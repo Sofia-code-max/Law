@@ -1,0 +1,153 @@
+.nav{
+    display: flex;
+    justify-content: flex-end;
+    background-color: #1e313e;
+    padding: 10px;
+}
+.itm{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #efd3a2;
+    padding: 20px;
+}
+body{
+    margin: 0;
+}
+.section-header{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.heading{
+    color: #1e313e;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.section{
+    display: flex;
+    justify-content: space-around;
+    background-color: #1e313e;
+    padding: 60px;
+}
+.abus{
+    display: flex;
+    align-self: center;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    padding: 10px;
+}
+.wrap{
+    display: flex;
+    background-color: #1e313e;
+    padding: 0 ;
+    color: white;
+ }
+ .resons{
+    padding: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px; 
+    display: flex;
+    justify-content: space-around;
+ }
+ span{
+    color:#1e313e ;
+    background-color:#bb8a5e;
+    border-radius:50px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 70px;
+    margin: 40px;
+    padding: 20px;
+ }
+ .services{
+    display: flex;
+    justify-content: center;
+    background-color: #1e313e;
+    padding: 60px;
+ }
+ .money{
+    display: flex;
+    justify-content: center;
+    background-color: #1e313e;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    padding: 10px;
+ }
+ .map{
+    display: flex;
+    justify-content: center;
+    background-color: #1e313e;
+    padding: 50px;
+ }
+ .contaner-m{
+    background-color: #1e313e;
+    padding: 5px;
+ }
+ .content{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+ }
+ .a{
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+ }
+ .btn{
+    padding: 30px;
+    border-radius: 30px;
+    margin: 10px;
+    background-color: #1e313e;
+ }
+ @media all and (max-width:800px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+   
+    .section{
+        display: flex;
+        flex-direction: column;  
+    }
+    .wrap{
+        display: flex;
+        flex-direction: column;
+    }
+    .money{
+        display: flex;
+        flex-wrap: wrap;  
+    }
+    .foto{
+        width: 200px;
+    }
+
+    .resons{
+        
+      margin-right: 100px;
+    }
+
+
+
+
+    
+}
+
+@media all and (max-width:500px) {
+
+
+ 
+
+    .span{
+     
+        justify-content: flex-start;
+    }
+
+
+    
+}
+
+
